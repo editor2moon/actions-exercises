@@ -6,4 +6,4 @@ def divide(a, b):
         raise ValueError("Nie dziel przez zero")
     return a / b
 
-# test
+# test2
