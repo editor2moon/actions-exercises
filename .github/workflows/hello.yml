@@ -8,3 +8,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo "Hello z GitHub Actions!"
+      
+      - name: Informacje o uruchomieniu
+        run: |
+          echo "Repo: ${{ github.repository }}"
+          echo "Branch: ${{ github.ref_name }}"
+          echo "Kto uruchomił: ${{ github.actor }}"
+          echo "Runner OS: ${{ runner.os }}"
+          ls -la
+
+      - uses: actions/checkout@v4
+
+      - name: Pliki po checkout
+        run: ls -la
