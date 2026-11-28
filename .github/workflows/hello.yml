@@ -21,3 +21,11 @@ jobs:
 
       - name: Pliki po checkout
         run: ls -la
+
+      - name: Sekret i zmienna
+        env:
+          SEKRET: ${{ secrets.MOJ_SEKRET }}
+        run: |
+          echo "Zmienna: ${{ vars.POWITANIE }}"
+          echo "Sekret: $SEKRET"
+          echo "Długość sekretu: ${#SEKRET}"
